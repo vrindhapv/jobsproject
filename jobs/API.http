@@ -1,0 +1,40 @@
+#api call for listing all 
+###
+GET http://127.0.0.1:8000/job/
+Accept: application/json
+
+#api call for add jobs
+###
+POST http://127.0.0.1:8000/job/
+Content-Type: application/json
+
+{
+    "title":"software tester",
+    "location":"thrissur",
+    "salary":18000,
+    "experience":5,
+    "company":"deloitte"
+}
+
+#api call for retrieve specific job
+###
+GET http://127.0.0.1:8000/job/1/
+Accept: application/json
+
+#api call for delete job
+###
+DELETE http://127.0.0.1:8000/job/4/
+Content-Type: application/json
+
+#api call for update job
+###
+PUT http://127.0.0.1:8000/job/7/
+Content-Type: application/json
+
+{  
+     "title":"hr",
+     "location":"banglore",
+    "salary":24000,
+    "experience":6
+}
+
